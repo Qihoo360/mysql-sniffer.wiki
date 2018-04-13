@@ -8,3 +8,7 @@ Welcome to the mysql-sniffer wiki!
 
 ### lvs的问题
 有lvs环境下，如果client IP是保存在在每个连接阶段的tcp opt字段中，那么mysql-sniffer提取的真实的client IP而不是lvs的IP。
+
+### 注意
+
+暂时不支持mac/windows
